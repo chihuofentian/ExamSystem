@@ -1,0 +1,92 @@
+# ===================== 操作系统通用忽略 =====================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+*.swp
+*.swo
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===================== 后端（Spring Boot/Maven）专属忽略 =====================
+# 编译产物（核心忽略）
+backend/target/
+# IDE配置（IDEA）
+backend/.idea/
+backend/*.iml
+backend/*.iws
+backend/*.ipr
+# 日志文件
+backend/logs/
+backend/*.log
+backend/log/
+# 忽略开发环境的配置文件
+backend/src/main/resources/application-dev.yml
+# Maven临时文件
+backend/pom.xml.tag
+backend/pom.xml.releaseBackup
+backend/pom.xml.versionsBackup
+backend/pom.xml.next
+backend/release.properties
+backend/dependency-reduced-pom.xml
+backend/buildNumber.properties
+backend/.mvn/
+# 运行时临时文件
+backend/hs_err_pid*
+backend/replay_pid*
+backend/*.class
+
+# ===================== 前端（Vite/Vue）专属忽略 =====================
+# 依赖包（核心忽略，体积大）
+frontend/node_modules/
+# 打包产物
+frontend/dist/
+frontend/build/
+# 环境变量（本地敏感配置）
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+frontend/.env.test.local
+# 缓存/临时文件
+frontend/.npm/
+frontend/.pnpm-store/
+frontend/.yarn/
+frontend/yarn-error.log
+frontend/.eslintcache
+frontend/vite.config.js.timestamp-*
+frontend/.vite/
+# IDE/编辑器配置
+frontend/.idea/
+frontend/.vscode/
+frontend/*.sublime-*
+frontend/.editorconfig.bak
+# 调试/测试文件
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+frontend/test-report/
+
+# ===================== 全局IDE/工具忽略 =====================
+# 根目录IDE配置
+.idea/
+.vscode/
+*.log
+*.bak
+*.swp
